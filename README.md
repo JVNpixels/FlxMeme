@@ -3,7 +3,7 @@
 ---
 ### A HaxeFlixel project where you can make memes!
 NOTE: It is only limited to those early 2000's style type of memes.
-Version: v1.0.2
+Version: v1.0.3
 
 ### You can:
 - Customize Texts.

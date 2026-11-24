@@ -2,6 +2,17 @@
 
 ---
 # Changelog:
+v1.0.4 - 11/22/26 - Colors Update
+- Added title screen!
+- Texts can now be colored!
+- Texts can now have custom fonts!
+- Sounds are organized!
+- New typing sounds!
+- New painting sounds for when applying colors!
+v1.0.3 - 8/10/25 - Sizing Update
+- Texts can now be sized, using the keys [2&3] while holding on the object. Accompanied by sounds.
+- Texts can be reset to their orignal size (64), by pressing 4 while holding on the object. Accompanied by a sound as well.
+- Images can now be resized, similar to how texts can be resied.
 v1.0.2 - 8/9/25 - Polishing Update
 - Texts can now be centered on the Y-Axis.
 - Click sounds now play when you click/release your mouse.
